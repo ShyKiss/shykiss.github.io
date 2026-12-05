@@ -1,12 +1,12 @@
 window.STEAM_DATA = {
-  "updatedAt": "2026-12-05T14:54:45.140Z",
+  "updatedAt": "2026-12-05T23:37:29.351Z",
   "name": "katamarantina",
   "profileUrl": "https://steamcommunity.com/id/beerymaid",
-  "avatar": "https://avatars.fastly.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
-  "onlineState": "in-game",
-  "statusMessage": "In-Game<br/>The Witcher 3: Wild Hunt — Remastered",
+  "avatar": "https://avatars.akamai.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
+  "onlineState": "offline",
+  "statusMessage": "Offline",
   "level": "25",
-  "games": "148",
+  "games": "149",
   "hoursLast2Weeks": 0,
   "mostPlayed": [
     {
@@ -16,8 +16,8 @@ window.STEAM_DATA = {
     },
     {
       "name": "The Witcher 3: Wild Hunt — Remastered",
-      "hoursLast2Weeks": 23.5,
-      "hoursTotal": 279
+      "hoursLast2Weeks": 20.4,
+      "hoursTotal": 280
     },
     {
       "name": "Red Dead Redemption 2",
