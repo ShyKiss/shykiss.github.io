@@ -1,8 +1,8 @@
 window.STEAM_DATA = {
-  "updatedAt": "2026-12-07T05:15:30.003Z",
+  "updatedAt": "2026-12-07T17:54:27.594Z",
   "name": "katamarantina",
   "profileUrl": "https://steamcommunity.com/id/beerymaid",
-  "avatar": "https://avatars.akamai.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
+  "avatar": "https://avatars.fastly.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
   "onlineState": "online",
   "statusMessage": "Online",
   "level": "25",
@@ -11,7 +11,7 @@ window.STEAM_DATA = {
   "mostPlayed": [
     {
       "name": "Zenless Zone Zero",
-      "hoursLast2Weeks": 23.4,
+      "hoursLast2Weeks": 23.2,
       "hoursTotal": 181
     },
     {
@@ -21,7 +21,7 @@ window.STEAM_DATA = {
     },
     {
       "name": "Red Dead Redemption 2",
-      "hoursLast2Weeks": 9.8,
+      "hoursLast2Weeks": 8.8,
       "hoursTotal": 236
     }
   ]
