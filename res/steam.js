@@ -1,5 +1,5 @@
 window.STEAM_DATA = {
-  "updatedAt": "2026-12-16T20:36:35.250Z",
+  "updatedAt": "2026-12-17T21:37:43.698Z",
   "name": "katamarantina",
   "profileUrl": "https://steamcommunity.com/id/beerymaid",
   "avatar": "https://avatars.akamai.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
@@ -11,8 +11,8 @@ window.STEAM_DATA = {
   "mostPlayed": [
     {
       "name": "Zenless Zone Zero",
-      "hoursLast2Weeks": 14.4,
-      "hoursTotal": 185
+      "hoursLast2Weeks": 10,
+      "hoursTotal": 186
     },
     {
       "name": "Drunken Goddess Reflux",
