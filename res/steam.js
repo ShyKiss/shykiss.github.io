@@ -1,8 +1,8 @@
 window.STEAM_DATA = {
-  "updatedAt": "2026-12-17T21:37:43.698Z",
+  "updatedAt": "2026-12-21T13:50:10.236Z",
   "name": "katamarantina",
   "profileUrl": "https://steamcommunity.com/id/beerymaid",
-  "avatar": "https://avatars.akamai.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
+  "avatar": "https://avatars.fastly.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
   "onlineState": "online",
   "statusMessage": "Online",
   "level": "26",
@@ -10,19 +10,19 @@ window.STEAM_DATA = {
   "hoursLast2Weeks": 0,
   "mostPlayed": [
     {
-      "name": "Zenless Zone Zero",
-      "hoursLast2Weeks": 10,
-      "hoursTotal": 186
-    },
-    {
       "name": "Drunken Goddess Reflux",
       "hoursLast2Weeks": 9,
       "hoursTotal": 9
     },
     {
-      "name": "Red Dead Redemption 2",
-      "hoursLast2Weeks": 5.8,
-      "hoursTotal": 238
+      "name": "Zenless Zone Zero",
+      "hoursLast2Weeks": 5.6,
+      "hoursTotal": 187
+    },
+    {
+      "name": "The Outlast Trials",
+      "hoursLast2Weeks": 2.4,
+      "hoursTotal": 1612
     }
   ]
 };
