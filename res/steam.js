@@ -1,10 +1,10 @@
 window.STEAM_DATA = {
-  "updatedAt": "2026-12-21T13:50:10.236Z",
+  "updatedAt": "2026-12-22T22:38:17.234Z",
   "name": "katamarantina",
   "profileUrl": "https://steamcommunity.com/id/beerymaid",
   "avatar": "https://avatars.fastly.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
-  "onlineState": "online",
-  "statusMessage": "Online",
+  "onlineState": "offline",
+  "statusMessage": "Offline",
   "level": "26",
   "games": "151",
   "hoursLast2Weeks": 0,
@@ -16,8 +16,8 @@ window.STEAM_DATA = {
     },
     {
       "name": "Zenless Zone Zero",
-      "hoursLast2Weeks": 5.6,
-      "hoursTotal": 187
+      "hoursLast2Weeks": 6,
+      "hoursTotal": 188
     },
     {
       "name": "The Outlast Trials",
