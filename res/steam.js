@@ -1,5 +1,5 @@
 window.STEAM_DATA = {
-  "updatedAt": "2026-12-25T03:53:36.333Z",
+  "updatedAt": "2026-12-25T12:50:42.902Z",
   "name": "katamarantina",
   "profileUrl": "https://steamcommunity.com/id/beerymaid",
   "avatar": "https://avatars.fastly.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
@@ -16,7 +16,7 @@ window.STEAM_DATA = {
     },
     {
       "name": "Zenless Zone Zero",
-      "hoursLast2Weeks": 6.6,
+      "hoursLast2Weeks": 5.1,
       "hoursTotal": 189
     },
     {
