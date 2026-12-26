@@ -1,8 +1,8 @@
 window.STEAM_DATA = {
-  "updatedAt": "2026-12-26T12:08:09.920Z",
+  "updatedAt": "2026-12-26T21:13:31.942Z",
   "name": "katamarantina",
   "profileUrl": "https://steamcommunity.com/id/beerymaid",
-  "avatar": "https://avatars.akamai.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
+  "avatar": "https://avatars.fastly.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
   "onlineState": "online",
   "statusMessage": "Online",
   "level": "26",
@@ -15,14 +15,14 @@ window.STEAM_DATA = {
       "hoursTotal": 190
     },
     {
-      "name": "Drunken Goddess Reflux",
-      "hoursLast2Weeks": 5.3,
-      "hoursTotal": 9
-    },
-    {
       "name": "Teardown",
       "hoursLast2Weeks": 1.2,
       "hoursTotal": 116
+    },
+    {
+      "name": "The Long Dark",
+      "hoursLast2Weeks": 0.4,
+      "hoursTotal": 16.2
     }
   ]
 };
