@@ -1,8 +1,8 @@
 window.STEAM_DATA = {
-  "updatedAt": "2026-12-27T12:22:22.953Z",
+  "updatedAt": "2026-12-27T21:42:02.212Z",
   "name": "katamarantina",
   "profileUrl": "https://steamcommunity.com/id/beerymaid",
-  "avatar": "https://avatars.akamai.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
+  "avatar": "https://avatars.fastly.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
   "onlineState": "online",
   "statusMessage": "Online",
   "level": "26",
@@ -11,7 +11,7 @@ window.STEAM_DATA = {
   "mostPlayed": [
     {
       "name": "Zenless Zone Zero",
-      "hoursLast2Weeks": 5.5,
+      "hoursLast2Weeks": 5.6,
       "hoursTotal": 190
     },
     {
