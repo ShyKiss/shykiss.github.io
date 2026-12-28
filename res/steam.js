@@ -1,5 +1,5 @@
 window.STEAM_DATA = {
-  "updatedAt": "2026-12-27T21:42:02.212Z",
+  "updatedAt": "2026-12-28T03:55:36.016Z",
   "name": "katamarantina",
   "profileUrl": "https://steamcommunity.com/id/beerymaid",
   "avatar": "https://avatars.fastly.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
