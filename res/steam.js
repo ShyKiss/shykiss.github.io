@@ -1,5 +1,5 @@
 window.STEAM_DATA = {
-  "updatedAt": "2026-12-28T03:55:36.016Z",
+  "updatedAt": "2026-12-28T15:07:55.348Z",
   "name": "katamarantina",
   "profileUrl": "https://steamcommunity.com/id/beerymaid",
   "avatar": "https://avatars.fastly.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
@@ -11,8 +11,8 @@ window.STEAM_DATA = {
   "mostPlayed": [
     {
       "name": "Zenless Zone Zero",
-      "hoursLast2Weeks": 5.6,
-      "hoursTotal": 190
+      "hoursLast2Weeks": 6.4,
+      "hoursTotal": 191
     },
     {
       "name": "Teardown",
