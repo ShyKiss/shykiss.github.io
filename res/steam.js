@@ -1,8 +1,8 @@
 window.STEAM_DATA = {
-  "updatedAt": "2026-12-30T23:37:24.557Z",
+  "updatedAt": "2026-12-31T04:22:44.598Z",
   "name": "katamarantina",
   "profileUrl": "https://steamcommunity.com/id/beerymaid",
-  "avatar": "https://avatars.akamai.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
+  "avatar": "https://avatars.fastly.steamstatic.com/fbc615c6d2a0383400729876323022f57cae5110_full.jpg",
   "onlineState": "offline",
   "statusMessage": "Offline",
   "level": "26",
