@@ -1,5 +1,5 @@
 window.HOYOLAB_DATA = {
-  "updatedAt": "2027-01-02T06:54:25.396Z",
+  "updatedAt": "2027-01-02T18:38:18.836Z",
   "profileUrl": "https://enka.network/zzz/1504611737",
   "game": "Zenless Zone Zero",
   "nickname": "CnepmarJloT_RU",
@@ -16,7 +16,7 @@ window.HOYOLAB_DATA = {
       "prefixIcon": "https://enka.network/ui/zzz/Crown.png"
     },
     {
-      "count": 31,
+      "count": 32,
       "name": "Опасный штурм: Распад",
       "icon": "https://enka.network/ui/zzz/Assault02.png",
       "prefixIcon": "https://enka.network/ui/zzz/Crown.png"
